@@ -58,6 +58,8 @@ class TaskTest
         Task.WaitAll(weatherTask2, emailTask2);
         Console.WriteLine("Got the weather.");
         Console.WriteLine("Got the email status.");
+
+        // all tasks done
     }
 
 
@@ -76,7 +78,6 @@ class TaskTest
         Console.WriteLine("Returning the email status.");
         return new EmailStatus { Status = "Great!!"};
     }
-
 }
 
 
