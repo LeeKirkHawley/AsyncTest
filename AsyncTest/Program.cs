@@ -20,7 +20,6 @@
 //Got the weather.
 //Got the email status.
 
-// I don't see any difference in the concurrency
 
 TaskTest taskText = new TaskTest();
 await taskText.DoTaskTest();
@@ -48,7 +47,6 @@ class TaskTest
         Console.WriteLine("Got the weather.");
         EmailStatus email = await emailTask1;
         Console.WriteLine("Got the email status.");
-
 
 
         // Tasks processed in parallel
